@@ -1,4 +1,4 @@
-const CACHE_NAME = 'paiban-v1';
+const CACHE_NAME = 'paiban-v3';
 const ASSETS = [
   './index.html',
   './manifest.webmanifest',
